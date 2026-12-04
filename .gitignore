@@ -1,0 +1,17 @@
+# Target directories
+backend/*/target/
+backend/target/
+frontend/dist/
+frontend/node_modules/
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment overrides & local dev DB
+.env
+*.log
+data/
